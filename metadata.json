@@ -1,5 +1,5 @@
 {
-  "name": "Property Management Portal",
+  "name": "Property Management One Portal",
   "description": "A comprehensive property management platform featuring role-based access for owners, managers, and tenants. Manage properties, tenant leases, automated rent invoices, maintenance tickets, and financial reports.",
   "requestFramePermissions": ["camera"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
