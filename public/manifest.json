@@ -1,0 +1,30 @@
+{
+  "name": "Property Management Portal",
+  "short_name": "Prop Portal",
+  "description": "A comprehensive property management platform for owners, managers, and tenants. Log rent, manage vacancies, coordinate repair dispatch, and track financial balances.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBFBF9",
+  "theme_color": "#5A5A40",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/src/assets/images/pwa_icon_512_1780593072909.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/src/assets/images/pwa_icon_512_1780593072909.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/src/assets/images/pwa_icon_512_1780593072909.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
